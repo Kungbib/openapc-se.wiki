@@ -1,10 +1,15 @@
 # The aim of this repository is:
-•to release datasets on fees paid for Open Access journal articles by Swedish HEI sector under an Open Database Licence.
+* to release datasets on fees paid for Open Access journal articles by Swedish HEI sector under an Open Database Licence.
 
-•to demonstrate how reporting on fee-based Open Access publishing can be made more transparent and reproducible across institutions which is an important aspect in the preparation for the transition from a subscription based marked to an open access publishing infrastructure. This transition needs a valid empirical foundation and can only be realised by standardized reporting
+* to demonstrate how reporting on fee-based Open Access publishing can be made more transparent and reproducible across institutions. This is an important aspect in the preparation for the transition from a subscription based marked to an open access publishing infrastructure. 
 
-Stakeholders (politics, research organisations, funding
-organisations, universities, libraries, ...)
+* This transition needs a valid empirical foundation and can only be realised by standardized reporting
+
+* Meet the demand from stakeholders: HEI, government, research organisations, funding organisations, libraries
+
+
+
+
 Academic research on Open Science
 
 koppling till SwePub  -svag datakvalitet från lärosätena gällande oa, förstärkning behövs via open apc-databas
@@ -15,7 +20,7 @@ Contributing institutions have only to provide DOI list and
 gross price per article
 
 
-Use of external sources
+## Use of external sources
 
 External sources were used to compile the dataset. This allows for disambiguated information on publishers and journals in order to make cost data comparable. Shared identifiers for publications (e.g. PMID) are provided as well.
 
