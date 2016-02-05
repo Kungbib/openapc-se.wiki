@@ -5,7 +5,7 @@
 
 * establish a valid empirical foundation which can only be realised by standardised reporting on APC costs
 
-* meet the demands from stakeholders who need a valid data base to be able to monitor and evaluate open access funding policies or transformation strategies: HEI, government, library consortia, research and funding organisations 
+* meet the demands from stakeholders who need a valid database to be able to monitor and evaluate open access funding policies or transformation strategies: HEI, government, library consortia, research and funding organisations 
 
 * establish workflows for a transparent and efficient handling of APC costs
 
