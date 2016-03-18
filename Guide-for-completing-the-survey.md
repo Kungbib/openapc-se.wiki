@@ -1,4 +1,4 @@
-This page describes how to complete the survey template. For questions, please contact camilla.smith@kb.se.
+This page describes how to complete the survey template. For questions, please contact camilla.smith at kb.se.
 
 ## Template definitions
 
