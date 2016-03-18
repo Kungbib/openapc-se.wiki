@@ -5,17 +5,3 @@
 
 * establish a valid empirical foundation which can only be realised by standardised reporting on APC costs
 
-* meet the demands from stakeholders who need a valid database to be able to monitor and evaluate open access funding policies or transformation strategies: HEI, government, library consortia, research and funding organisations 
-
-* establish workflows for a transparent and efficient handling of APC costs
-
-* facilitate open access analytics, eg. oa-funding, time of payment, paying agency
-
-* enable the organisation of fee-based open access publishing in an efficient and sustainable way
-
-* learn about the market for APCs and the development of both full open access journals and hybrid journals 
-
-* model different APC offsetting schemes which have been developed for negotiations with publishers
-
-
-
