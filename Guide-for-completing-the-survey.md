@@ -2,42 +2,42 @@ This page describes how to complete the survey template. For questions, please c
 
 ## Template definitions
 
-#### institution  
+### institution  
 Name of University and department
 
-#### period
+### period
 Financial year
 
-#### cost
+### cost
 Article processing charge. The actual invoice amount for the APC payment (including value added tax) for the article in EUR. If the invoice was paid in a different currency please convert it to EUR.
 
 In case an article has been published with a discount (or a coupon), enter the actual invoice amount.
 
-#### doi  
+### doi  
 Digital Object Identifier  
 Unique resource identifier, e.g. 10.1109/IPDPS.2006.1639502
 
-#### is_hybrid
+### is_hybrid
 Enter TRUE if the article was published in a subscription based journal or FALSE if the article was published in a pure open access journal.
 
-#### publisher  
+### publisher  
 Publisher name
 
-#### journal_full_title  
+### journal_full_title  
 Journal title  
 No abbreviated titles
 
-#### issn  
+### issn  
 International Standard Serial Numbers  
 An 8-digit code to identify the resource uniquely
 
-#### issn_print  
+### issn_print  
 ISSN for a printed journal
 
-#### issn_electronic  
+### issn_electronic  
 ISSN for an electronic journal
 
-#### url  
+###`` url  
 URL to the article 
 
 
