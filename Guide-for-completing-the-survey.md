@@ -1,6 +1,6 @@
 ## Template definitions  
 
-> This page describes how to complete the survey template. For questions, please contact: **camilla.smith[at]kb.se**
+> This page describes how to complete the survey template. For questions, please contact: **camilla.smith [at] kb.se**
 
 ### institution  
 Name of University and department
