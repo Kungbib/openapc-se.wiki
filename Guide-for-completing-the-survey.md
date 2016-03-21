@@ -14,7 +14,7 @@ Article processing charge. The actual invoice amount for the APC payment (includ
 In case an article has been published with a discount (or a coupon), enter the actual invoice amount.
 
 #### doi  
-Digital Object Identifier
+Digital Object Identifier  
 Unique resource identifier, e.g. 10.1109/IPDPS.2006.1639502
 
 #### is_hybrid
