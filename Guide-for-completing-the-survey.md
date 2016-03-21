@@ -11,7 +11,7 @@ Financial year
 #### cost
 Article processing charge. The actual invoice amount for the APC payment (including value added tax) for the article in EUR. If the invoice was paid in a different currency please convert it to EUR.
 
-In case an article has been published with a discount (or a coupon), enter the actual invoice amount (make a note in the note field if you know the discount information.
+In case an article has been published with a discount (or a coupon), enter the actual invoice amount.
 
 #### doi  
 Digital Object Identifier
