@@ -37,7 +37,7 @@ ISSN for a printed journal
 ### issn_electronic  
 ISSN for an electronic journal
 
-###`` url  
+### url  
 URL to the article 
 
 
