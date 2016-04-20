@@ -4,18 +4,22 @@
 
 ### institution  
 University code in Swepub.
-Exa.ple: `kth`
+
+Example: `kth`
 
 ### period
-Financial year
+Financial year (four digits)
+
+Example: `2015`
 
 ### cost
-Article processing charge. The actual invoice amount for the APC payment (including value added tax) for the article in EUR. If the invoice was paid in a different currency please convert it to EUR.
+Article processing charge. The actual invoice amount for the APC payment (including value added tax) for the article in EUR. If the invoice was paid in a different currency please convert it to EUR. In case an article has been published with a discount (or a coupon), enter the actual invoice amount.
 
-In case an article has been published with a discount (or a coupon), enter the actual invoice amount.
+Example: `328`
 
 ### doi  
-Digital Object Identifier  
+Digital Object Identifier
+
 Example: `10.1109/IPDPS.2006.1639502`
 
 ### is_hybrid
