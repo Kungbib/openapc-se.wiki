@@ -3,7 +3,7 @@
 > This page describes how to complete the survey template. For questions, please contact: **camilla.smith [at] kb.se**
 
 ### institution  
-University code in Swepub.
+University code in [Swepub](http://bibliometri.swepub.kb.se/bibliometri).
 
 Example: `kth`
 
