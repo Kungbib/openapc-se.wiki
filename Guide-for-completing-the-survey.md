@@ -3,7 +3,8 @@
 > This page describes how to complete the survey template. For questions, please contact: **camilla.smith [at] kb.se**
 
 ### institution  
-Name of University
+University code in Swepub.
+Exa.ple: `kth`
 
 ### period
 Financial year
@@ -15,7 +16,7 @@ In case an article has been published with a discount (or a coupon), enter the a
 
 ### doi  
 Digital Object Identifier  
-Unique resource identifier, e.g. 10.1109/IPDPS.2006.1639502
+Example: `10.1109/IPDPS.2006.1639502`
 
 ### is_hybrid
 Enter TRUE if the article was published in a subscription based journal or FALSE if the article was published in a pure open access journal.
