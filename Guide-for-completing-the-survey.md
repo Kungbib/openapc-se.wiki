@@ -25,12 +25,18 @@ Example: `10.1109/IPDPS.2006.1639502`
 ### is_hybrid
 Enter TRUE if the article was published in a subscription based journal or FALSE if the article was published in a pure open access journal.
 
+Example: `TRUE`
+
 ### publisher  
 Publisher name
+
+Example: `Elsevier`
 
 ### journal_full_title  
 Journal title  
 No abbreviated titles
+
+Example: `Procedia Computer Science`
 
 ### issn  
 International Standard Serial Numbers  
