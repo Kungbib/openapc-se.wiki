@@ -40,7 +40,7 @@ Example: `Procedia Computer Science`
 
 ### issn  
 International Standard Serial Numbers  
-An 8-digit code to identify the resource uniquely
+An 8-digit code to identify the resource uniquely in blocks of 4 characters each, separated by a hyphen.
 
 Example: `1877-0509`
 
