@@ -3,7 +3,7 @@
 > This page describes how to complete the survey template. For questions, please contact: **camilla.smith [at] kb.se**
 
 ### institution  
-University code in [Swepub](http://bibliometri.swepub.kb.se/bibliometri).
+Institution code in [Swepub](http://bibliometri.swepub.kb.se/bibliometri).
 
 Example: `kth`
 
@@ -42,6 +42,8 @@ Example: `Procedia Computer Science`
 International Standard Serial Numbers  
 An 8-digit code to identify the resource uniquely
 
+Example: `1877-0509`
+
 ### issn_print  
 ISSN for a printed journal
 
@@ -49,7 +51,9 @@ ISSN for a printed journal
 ISSN for an electronic journal
 
 ### url  
-URL to the article 
+URL to the article (fulltextlänk)
+
+Example: `http://www.sciencedirect.com/science/article/pii/S1877050915008108`
 
 
 
