@@ -3,9 +3,12 @@
 > This page describes how to complete the survey template. For questions, please contact: **camilla.smith [at] kb.se**
 
 Example:  
+
+
+
 | institution | period | cost | doi | is_hybrid | publisher | journal_full_title | issn | issn_print | issn_electronic| url |  
 | ---------- |----- |----- |----- |----- |----- |----- |----- |----- |----- |----- |  
-| Faculty of Health and Society | 2015 | 3000 | 10.1177/1468796815588620  | TRUE | Sage | Ethnicities | 1468-7968 | 1741-2706 | http://etn.sagepub.com/content/early/2015/05/29/1468796815588620 |
+| Faculty of Health and Society | 2015 | 3000 | 10.1177/1468 | TRUE | Sage | Ethnicities | 1468-7968 | | 1741-2706 | http://etn.sagepub.com/815588620 |
 
 
 ### institution  
