@@ -18,7 +18,7 @@ Article processing charge. The actual invoice amount for the APC payment (includ
 Example: `328`
 
 ### doi  
-Digital Object Identifier
+Digital Object Identifier. Use [shortDOI Service](http://shortdoi.org/) for validation.
 
 Example: `10.1109/IPDPS.2006.1639502`
 
