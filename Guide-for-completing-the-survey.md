@@ -3,7 +3,7 @@
 > This page describes how to complete the survey template. For questions, please contact: **camilla.smith [at] kb.se**
 
 ### institution  
-Institution code in [Swepub](http://bibliometri.swepub.kb.se/bibliometri).
+Institution code in [Swepub](http://bibliometri.swepub.kb.se/bibliometri). See the list of [contributors](https://github.com/Kungbib/openapc-se#pilot-contributors) (institution code in parenthesis).
 
 Example: `kth`
 
