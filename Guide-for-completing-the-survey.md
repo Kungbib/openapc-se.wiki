@@ -50,7 +50,8 @@ Example: `Procedia Computer Science`
 
 ### issn  
 International Standard Serial Numbers  
-An 8-digit code to identify the resource uniquely in blocks of 4 characters each, separated by a hyphen.
+An 8-digit code to identify the resource uniquely in blocks of 4 characters each, separated by a hyphen.  
+If it is known whether the ISSN is for the printed or the electronic journal, use the separate fields for issn_print and/or issn_electronic.
 
 Example: `1877-0509`
 
