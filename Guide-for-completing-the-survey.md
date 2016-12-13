@@ -1,6 +1,6 @@
 ## Template definitions  
 
-> This page describes how to complete the survey template. Save the data as .tsv (tab-separated) files. For questions, please contact: **camilla.smith [at] kb.se**
+> This page describes how to complete the survey template. Save the data as .tsv (tab-separated) files. For questions, please contact: **ulf.kronman [at] kb.se**
 
 Example:
 (scroll sideways to see full table)  
