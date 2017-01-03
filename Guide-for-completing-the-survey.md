@@ -1,6 +1,8 @@
 ## Template definitions  
 
-> This page describes how to complete the survey template. Save the data as .tsv (tab-separated) files. For questions, please contact: **ulf.kronman [at] kb.se**
+This wiki page describes how to complete the survey template. You may load the TAB-sparated (TSV) template into MS Excel to enter your information about publications and APC's.
+
+When you are finished editing, save the Excel or data file as a .tsv (tab-separated) file. For questions, please contact: **ulf.kronman [at] kb.se**
 
 Example:
 (scroll sideways to see full table)  
@@ -13,7 +15,7 @@ Example:
 
 
 ### institution  
-Institution code in [Swepub](http://bibliometri.swepub.kb.se/bibliometri). See the list of [contributors](https://github.com/Kungbib/openapc-se#pilot-contributors) (institution code in parenthesis).
+Institution code in [Swepub](http://bibliometri.swepub.kb.se/bibliometri), lower case. See the list of [contributors](https://github.com/Kungbib/openapc-se#pilot-contributors) (institution code in parenthesis).
 
 Example: `kth`
 
