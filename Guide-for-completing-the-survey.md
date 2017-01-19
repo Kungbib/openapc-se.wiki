@@ -1,13 +1,27 @@
+# Guide for contributing data
+
+This wiki page describes how to complete the survey template. 
+
+You may contribute to the data gathering in the Open APC Sweden repository by downloading a template and filling in the fields in the template with data about the publication fees paid by your organisation. The filled template file is then uploaded to the Open APC Sweden GitHub site and your data is merged with other orgnisations' data and enriched with metadata from online services like DOAJ and CrossRef.
+
+Lastly, the data is run through an analysis script and the result is presented at our [statistics page](https://github.com/Kungbib/openapc-se/blob/master/statistics.md)
+
+## Templates
+
+In the [template directory](https://github.com/Kungbib/openapc-se/tree/master/template) of the project GitHub there are three types of templates for download and use:
+
+* template.csv - a comma-separated file. Each field is separated with a comma and each publication is to be a row of data
+* template.tsv - a TAB-separated file with a TAB character separating each field
+* template.xlsx - an Excel file
+
 ## Template definitions  
 
-This wiki page describes how to complete the survey template. You may load the TAB-sparated (TSV) template into MS Excel to enter your information about publications and APC's.
+You may load the TAB-sparated (TSV) template into MS Excel to enter your information about publications and APC's.
 
 When you are finished editing, save the Excel or data file as a .tsv (tab-separated) file. For questions, please contact: **ulf.kronman [at] kb.se**
 
 Example:
 (scroll sideways to see full table)  
-
-
 
 | institution | period | cost | doi | is_hybrid | publisher | journal_full_title | issn | issn_print | issn_electronic| url |  
 | ---------- |----- |----- |----- |----- |----- |----- |----- |----- |----- |----- |  
@@ -27,26 +41,28 @@ Example: `2015`
 ### cost
 Article processing charge. The actual invoice amount for the APC payment (including value added tax) for the article in EUR. If the invoice was paid in a different currency please convert it to EUR. In case an article has been published with a discount (or a coupon), enter the actual invoice amount.
 
-Example: `328`
+You may enter decimal data using a Swedish comma (,) as decimal delimiter or an English period (.) as delimiter, but please be consistent about this throughout the file.
+
+Example: `328,5` or `328.5`
 
 ### doi  
-Digital Object Identifier. Use [shortDOI Service](http://shortdoi.org/) for validation.
+Digital Object Identifier, without the http part. Use [shortDOI Service](http://shortdoi.org/) for validation.
 
 Example: `10.1109/IPDPS.2006.1639502`
 
 ### is_hybrid
-Enter TRUE if the article was published in a subscription based journal or FALSE if the article was published in a pure open access journal.
+Enter upprcase TRUE if the article was published in a subscription based journal or upprcase FALSE if the article was published in a pure open access journal.
 
-Example: `TRUE`
+Example: `TRUE` or `FALSE`
 
 ### publisher  
 Publisher name
 
-Example: `Elsevier`
+Example: `Elsevier` or `Taylor & Francis`
 
 ### journal_full_title  
 Journal title  
-No abbreviated titles
+Please don't use abbreviated titles and don't add ending periods after titles.
 
 Example: `Procedia Computer Science`
 
