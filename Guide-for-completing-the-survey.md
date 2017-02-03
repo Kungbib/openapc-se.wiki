@@ -41,6 +41,12 @@ Example: `2015`
 ### cost
 Article processing charge. The actual invoice amount for the APC payment (including value added tax) for the article in EUR. If the invoice was paid in a different currency please convert it to EUR. In case an article has been published with a discount (or a coupon), enter the actual invoice amount.
 
+Recommended conversion between SEK and EUR:
+
+* 2014: 0,11 EUR per SEK (multiply your SEK value with 0,11 to get EUR amount)
+* 2015: 0,11 EUR per SEK
+* 2016: 0,11 EUR per SEK
+
 You may enter decimal data using a Swedish comma (,) as decimal delimiter or an English period (.) as delimiter, but please be consistent about this throughout the file.
 
 Example: `328,5` or `328.5`
