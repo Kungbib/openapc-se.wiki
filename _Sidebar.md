@@ -10,11 +10,9 @@
 
 * [Summary Statistics](https://github.com/Kungbib/openapc-se/blob/master/statistics.md)
 
-<!---
 ### Technical Details
 
-* [[Data Enrichment Sources (APIs)|sources_api]]
---->
+* [[Data Enrichment Sources (APIs)|enhancement_sources]]
 
 ### Project GitHub
 

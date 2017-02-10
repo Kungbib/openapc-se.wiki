@@ -1,4 +1,4 @@
-## Data sources used for Open APC
+## Data sources used for data enhancement in Open APC Sweden
 
 |Source     |variable  |description     | api docu| format |  namespace | node |
 |:--------------|:---------|:-----------------|:----|:----|:----|:----|
@@ -14,14 +14,4 @@
 |Web of Science |`ut` |Web of Science record ID             | http://wokinfo.com/products_tools/products/related/amr/  | | | |
 |DOAJ           |`DOAJ` |Is the journal indexed in the DOAJ? (logical)    | https://doaj.org/csv | | | |
 
-## Possible problem areas
 
-### CrossRef
-
-- different namespace versions. (http://www.crossref.org/xschema/1.0 is used for articles before 2012)
-- need to check doi agency first
-- linking resource types are supported by api.crossref.org (see [rcrossref issue](https://github.com/ropensci/rcrossref/issues/85)).
-
-### DOAJ
-
-- csv file will be updated every 30 minutes. No versioning so far in order to detect discarded journals.
