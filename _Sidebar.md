@@ -1,5 +1,9 @@
 # Content
 
+### Meetings and workshops
+
+* [[Inaugural workshop and symposium 2016|meetings-workshops]]
+
 ### Documentation
 
 * [[Instructions for data entry|Instructions-for-data-entry]] 
@@ -14,7 +18,7 @@
 
 * [[Data Enrichment Sources (APIs)|enhancement_sources]]
 
-### Project GitHub
+### Project site on GitHub
 
 * [Project Documentation](https://github.com/Kungbib/openapc-se/wiki)
 * [Programs and Data](https://github.com/Kungbib/openapc-se)
