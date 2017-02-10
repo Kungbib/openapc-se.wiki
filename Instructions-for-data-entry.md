@@ -1,45 +1,60 @@
-# Guide for contributing data
+# Guide for contributing data to Open APC Sweden
 
-This wiki page describes how to complete the survey template. 
+[updated 2017-02-10]
 
-You may contribute to the data gathering in the Open APC Sweden repository by downloading a template and filling in the fields in the template with data about the publication fees paid by your organisation. The filled template file is then uploaded to the Open APC Sweden GitHub site and your data is merged with other orgnisations' data and enriched with metadata from online services like DOAJ and CrossRef.
+You may contribute to the data gathering in the Open APC Sweden repository by downloading a template and filling in the fields in the template with data about the publication fees paid by your organisation. The filled template file is then uploaded to the Open APC Sweden GitHub site and your data is merged with other orgnisations' data and enriched with metadata from online services like CrossRef and DOAJ.
 
-Lastly, the data is run through an analysis script and the result is presented at our [statistics page](https://github.com/Kungbib/openapc-se/blob/master/statistics.md)
+Finally, the data is run through an analysis script and the summary result is presented at our [statistics page](https://github.com/Kungbib/openapc-se/blob/master/statistics.md)
+
+## Data set
+
+The complete Open APC Sweden data set is composed of all the contributing institutions' delivered tabular datasets. Normalised journal titles and publisher names are imported from CrossRef via automated enrichment routines to make expenditures analysable. 
+
+The resulting summary data set is made available as an [enriched master CSV file](https://github.com/Kungbib/openapc-se/blob/master/data/apc_se.csv) on the project GitHub site.
+
 
 ## Templates
 
 In the [template directory](https://github.com/Kungbib/openapc-se/tree/master/template) of the project GitHub there are three types of templates for download and use:
 
 * template.csv - a comma-separated file. Each field is separated with a comma and each publication is to be a row of data
-* template.tsv - a TAB-separated file with a TAB character separating each field
-* template.xlsx - an Excel file
+* template.tsv - a TAB-separated file with a TAB character separating each field and each publication is to be a row of data
+* template.xlsx - an Excel file where and each publication is to be a row of data
 
-## Template definitions  
+The Excel file can easily be downloaded by clicking on its name and then pressing the "download" button on the page. The CSV and TSV files are a bit trickier, since they are being displayed in the GitHub interface and you have to click the "Raw" button and then save the resulting page to your hard disk.
 
-You may load the TAB-sparated (TSV) template into MS Excel to enter your information about publications and APC's.
+You may load the TAB-sparated (TSV) or comma-separated (CSV) template into MS Excel to enter your information about publications and APC's or use the Excel template directly.
 
-When you are finished editing, save the Excel or data file as a .tsv (tab-separated) file. For questions, please contact: **ulf.kronman [at] kb.se**
+When you are finished editing, save the Excel or data file as a .tsv (TAB-separated) file. TAB-separated files are preferred, due to Excel using semicolon as delimiter in comma-separated files.
+You may also upload the Excel file for us to convert or mail us the Excel or TSV file.
+
+## Template fields  
+
+Every data field is represented by a table column and every article conforms to a single table row. 
 
 Example:
 (scroll sideways to see full table)  
 
-| institution | period | cost | doi | is_hybrid | publisher | journal_full_title | issn | issn_print | issn_electronic| url |  
+| institution | period | euro | doi | is_hybrid | publisher | journal_full_title | issn | issn_print | issn_electronic| url |  
 | ---------- |----- |----- |----- |----- |----- |----- |----- |----- |----- |----- |  
-| mah | 2015 | 3000 | 10.1177/1468 | TRUE | Sage | Ethnicities | 1468-7968 | | 1741-2706 | http://etn.sagepub.com/815588620 |
+| mah | 2015 | 2200 | 10.1177/1468 | TRUE | Sage | Ethnicities | 1468-7968 | | 1741-2706 | http://etn.sagepub.com/815588620 |
 
+### Mandatory fields
 
-### institution  
-Institution code in [Swepub](http://bibliometri.swepub.kb.se/bibliometri), lower case. See the list of [contributors](https://github.com/Kungbib/openapc-se#pilot-contributors) (institution code in parenthesis).
+These mandatory fields must be present in every contribution:
+
+#### institution  
+Institution code in [Swepub](http://bibliometri.swepub.kb.se/bibliometri)in lower case for the organisation which covered the APC. You may view an updated [list of contributors here](https://github.com/Kungbib/openapc-se/blob/master/data/org_acronym_name_map.tsv).
 
 Example: `kth`
 
-### period
-Financial year (four digits)
+#### period
+Financial year (only four digits) of the of APC payment.
 
-Example: `2015`
+Example: `2016`
 
-### cost
-Article processing charge. The actual invoice amount for the APC payment (including value added tax) for the article in EUR. If the invoice was paid in a different currency please convert it to EUR. In case an article has been published with a discount (or a coupon), enter the actual invoice amount.
+### euro (previously named "cost")
+Article processing charge. The actual invoice amount for the APC payment for the article in EUR, including VAT and all additional fees. If the invoice was paid in a different currency please convert it to EUR. In case an article has been published with a discount (or a coupon), enter the actual invoice amount.
 
 Recommended conversion between SEK and EUR:
 
@@ -49,46 +64,65 @@ Recommended conversion between SEK and EUR:
 
 You may enter decimal data using a Swedish comma (,) as decimal delimiter or an English period (.) as delimiter, but please be consistent about this throughout the file.
 
-Example: `328,5` or `328.5`
+Example: `328,5` or `328.5` or rounded off to `329`
 
-### doi  
-Digital Object Identifier, without the http part. Use [shortDOI Service](http://shortdoi.org/) for validation.
+The OpenAPC dataset does not explicitly track special reasons which might influence prices, like prepayment discounts, central billing agreements or individual waivers. However, institutions are encouraged to give details on such circumstances in a README file which can be added to their individual data folders (see below).
+
+#### doi  
+Digital Object Identifier, _without_ the http part. Use [shortDOI Service](http://shortdoi.org/) for validation.
 
 Example: `10.1109/IPDPS.2006.1639502`
 
-### is_hybrid
-Enter upprcase TRUE if the article was published in a subscription based journal or upprcase FALSE if the article was published in a pure open access journal.
+If you don't have a working doi at hand, you need to enter data into the 4 optional fields below.
+
+#### is_hybrid
+Enter uppercase TRUE if the article was published in a subscription based journal or uppercase FALSE if the article was published in a fully open access journal.
 
 Example: `TRUE` or `FALSE`
 
-### publisher  
-Publisher name
+### Optional fields
+
+If the article does **not have a DOI assigned**, these 4 fields have to be given as well:
+
+#### publisher  
+Publisher name. For anlysis purposes, we would like to have the publisher name at a Bibsam consortia "contract level", which means that large publishers like Elsevier and Springer should have thir sub-publishers separated. For Springer, we would like you to enter Springer, Springer Open, BioMed Central, and Nature Publishing Group separately. For Elsevier, Cell Press goes separated from Elsevier.
 
 Example: `Elsevier` or `Taylor & Francis`
 
-### journal_full_title  
+The data enhancement process will map different publisher names against normalised publisher names, which might result in your entry ending up with a slightly different publisher name in the analysis.
+
+#### journal\_full\_title  
 Journal title  
 Please don't use abbreviated titles and don't add ending periods after titles.
 
 Example: `Procedia Computer Science`
 
-### issn  
-International Standard Serial Numbers  
+#### issn  
+International Standard Serial Number  
 An 8-digit code to identify the resource uniquely in blocks of 4 characters each, separated by a hyphen.  
-If it is known whether the ISSN is for the printed or the electronic journal, use the separate fields for issn_print and/or issn_electronic.
+If it is known whether the ISSN is for the printed or the electronic journal, use the separate fields for **issn\_print** and/or **issn\_electronic**.
 
 Example: `1877-0509`
 
-### issn_print  
-ISSN for a printed journal
+#### issn_print  
+ISSN for a printed journal, if known
 
-### issn_electronic  
-ISSN for an electronic journal
+#### issn_electronic  
+ISSN for an electronic journal, if known
 
-### url  
-URL to the article (fulltextlänk)
+#### url  
+A URL linking to the article full text (fulltextlänk)
 
 Example: `http://www.sciencedirect.com/science/article/pii/S1877050915008108`
+
+## Submission of data
+
+There are two ways to provide Open APC Sweden with your data:
+
+1. By sending a mail to `ulf.kronman [at] kb.se` with the Excel or CSV/TSV file attached.
+2. By initiating a _pull request_ on GitHub if you have an account and knows how to work with GitHub This process is described in a separate (upcoming) document in the project wiki.
+
+
 
 
 

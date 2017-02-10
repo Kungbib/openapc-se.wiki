@@ -6,6 +6,10 @@
 
 <!--- [[Updated instructions for data entry|guide-for-data-entry]] --->
 
+### Statistics
+
+* [Summary Statistics](https://github.com/Kungbib/openapc-se/blob/master/statistics.md)
+
 <!---
 ### Technical Details
 
