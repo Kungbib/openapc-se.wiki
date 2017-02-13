@@ -1,6 +1,6 @@
 # Guide for contributing data to Open APC Sweden
 
-[updated 2017-02-10]
+[updated 2017-02-13]
 
 You may contribute to the data gathering in the Open APC Sweden repository by downloading a template and filling in the fields in the template with data about the publication fees paid by your organisation. The filled template file is then uploaded to the Open APC Sweden GitHub site and your data is merged with other orgnisations' data and enriched with metadata from online services like CrossRef and DOAJ.
 
@@ -53,7 +53,7 @@ Financial year (only four digits) of the of APC payment.
 
 Example: `2016`
 
-### euro (previously named "cost")
+#### euro (previously named "cost")
 Article processing charge. The actual invoice amount for the APC payment for the article in EUR, including VAT and all additional fees. If the invoice was paid in a different currency please convert it to EUR. In case an article has been published with a discount (or a coupon), enter the actual invoice amount.
 
 Recommended conversion between SEK and EUR:
@@ -85,7 +85,9 @@ Example: `TRUE` or `FALSE`
 If the article does **not have a DOI assigned**, these 4 fields have to be given as well:
 
 #### publisher  
-Publisher name. For anlysis purposes, we would like to have the publisher name at a Bibsam consortia "contract level", which means that large publishers like Elsevier and Springer should have thir sub-publishers separated. For Springer, we would like you to enter Springer, Springer Open, BioMed Central, and Nature Publishing Group separately. For Elsevier, Cell Press goes separated from Elsevier.
+If you don't have entered a working DOI that we can use for lookup against CrossRef we would like you to enter the publisher name in this field. For analysis purposes, we would like to have the publisher name at a Bibsam consortia "contract level", which means that large publishers like Elsevier and Springer should have thir sub-publishers separated. For Springer, we would like you to enter Springer, Springer Open, BioMed Central, and Nature Publishing Group separately. For Elsevier, Cell Press goes separated from Elsevier.
+
+You may view a [[list of normalised publisher names here|publisher_names]].
 
 Example: `Elsevier` or `Taylor & Francis`
 
