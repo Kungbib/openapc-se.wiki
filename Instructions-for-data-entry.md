@@ -1,6 +1,6 @@
 # Guide for contributing data to Open APC Sweden
 
-[updated 2017-02-13]
+[updated 2017-03-14]
 
 You may contribute to the data gathering in the Open APC Sweden repository by downloading a template and filling in the fields in the template with data about the publication fees paid by your organisation. The filled template file is then uploaded to the Open APC Sweden GitHub site and your data is merged with other orgnisations' data and enriched with metadata from online services like CrossRef and DOAJ.
 
@@ -54,13 +54,15 @@ Financial year (only four digits) of the of APC payment.
 Example: `2016`
 
 #### euro (previously named "cost")
-Article processing charge. The actual invoice amount for the APC payment for the article in EUR, including VAT and all additional fees. If the invoice was paid in a different currency please convert it to EUR. In case an article has been published with a discount (or a coupon), enter the actual invoice amount.
+Article processing charge. The actual invoice amount for the APC payment for the article in EUR, including VAT and all additional fees. If the invoice was paid in a different currency please convert it to EUR. In case an article has been published with a discount (or a coupon), enter the actual invoice amount. If the publication was published without a fee, please enter 0 in the euro column (this is to get a more correct calculation of the average cost of OA publication).
 
 Recommended conversion between SEK and EUR:
 
 * 2014: 0,11 EUR per SEK (multiply your SEK value with 0,11 to get EUR amount)
 * 2015: 0,11 EUR per SEK
 * 2016: 0,11 EUR per SEK
+
+If you have to convert between another foreign currency like US$ or Brittish £ to Euro, you may either convert the currencies directly between each other or go via Swedish SEK as a middle currency, if you prefer.
 
 You may enter decimal data using a Swedish comma (,) as decimal delimiter or an English period (.) as delimiter, but please be consistent about this throughout the file.
 
