@@ -1,10 +1,10 @@
 # Guide for contributing data to Open APC Sweden
 
-[updated 2017-03-14]
+[updated 2017-04-21]
 
 You may contribute to the data gathering in the Open APC Sweden repository by downloading a template and filling in the fields in the template with data about the publication fees paid by your organisation. The filled template file is then uploaded to the Open APC Sweden GitHub site and your data is merged with other orgnisations' data and enriched with metadata from online services like CrossRef and DOAJ.
 
-Finally, the data is run through an analysis script and the summary result is presented at our [statistics page](https://github.com/Kungbib/openapc-se/blob/master/statistics.md)
+Finally, the data is run through an analysis script and the summary result is presented at our [statistics page](https://github.com/Kungbib/openapc-se/blob/master/statistics.md).
 
 ## Data set
 
@@ -19,9 +19,9 @@ In the [template directory](https://github.com/Kungbib/openapc-se/tree/master/te
 
 * template.csv - a comma-separated file. Each field is separated with a comma and each publication is to be a row of data
 * template.tsv - a TAB-separated file with a TAB character separating each field and each publication is to be a row of data
-* template.xlsx - an Excel file where and each publication is to be a row of data
+* [template.xlsx](https://github.com/Kungbib/openapc-se/blob/master/template/template.xlsx) - an Excel file where data about each publication is to be entered a row of data
 
-The Excel file can easily be downloaded by clicking on its name and then pressing the "download" button on the page. The CSV and TSV files are a bit trickier, since they are being displayed in the GitHub interface and you have to click the "Raw" button and then save the resulting page to your hard disk.
+The Excel file can easily be downloaded by clicking on its name and then pressing the "download" button on the page or the link above. The CSV and TSV files are a bit trickier, since they are being displayed in the GitHub interface and you have to click the "Raw" button and then save the resulting page to your hard disk.
 
 You may load the TAB-sparated (TSV) or comma-separated (CSV) template into MS Excel to enter your information about publications and APC's or use the Excel template directly.
 
@@ -35,7 +35,7 @@ Every data field is represented by a table column and every article conforms to 
 Example:
 (scroll sideways to see full table)  
 
-| institution | period | euro | doi | is_hybrid | publisher | journal_full_title | issn | issn_print | issn_electronic| url |  
+| institution | period | euro | doi | is_hybrid | publisher | journal\_full\_title | issn | issn_print | issn_electronic| url |  
 | ---------- |----- |----- |----- |----- |----- |----- |----- |----- |----- |----- |  
 | mah | 2015 | 2200 | 10.1177/1468 | TRUE | Sage | Ethnicities | 1468-7968 | | 1741-2706 | http://etn.sagepub.com/815588620 |
 
@@ -54,7 +54,7 @@ Financial year (only four digits) of the of APC payment.
 Example: `2016`
 
 #### euro (previously named "cost")
-Article processing charge. The actual invoice amount for the APC payment for the article in EUR, including VAT and all additional fees. If the invoice was paid in a different currency please convert it to EUR. In case an article has been published with a discount (or a coupon), enter the actual invoice amount. If the publication was published without a fee, please enter 0 in the euro column (this is to get a more correct calculation of the average cost of OA publication).
+Article processing charge. The actual invoice amount for the APC payment for the article in EUR, including all additional fees, but excluding VAT (if possible). If the invoice was paid in a different currency please convert it to EUR. In case an article has been published with a discount (or a coupon), enter the actual invoice amount. If the publication was published without a fee, please enter 0 in the euro column (this is to get a more correct calculation of the average cost of OA publication).
 
 Recommended conversion between SEK and EUR:
 
@@ -64,11 +64,11 @@ Recommended conversion between SEK and EUR:
 
 If you have to convert between another foreign currency like US$ or Brittish £ to Euro, you may either convert the currencies directly between each other or go via Swedish SEK as a middle currency, if you prefer.
 
-You may enter decimal data using a Swedish comma (,) as decimal delimiter or an English period (.) as delimiter, but please be consistent about this throughout the file.
+You may enter decimal data using a Swedish comma (,) as decimal delimiter or an English period (.) as decimal delimiter, but please be consistent about this throughout the file. If you are entering data in MS Excel, please don't format the cells for euro in Excel currency format, since this includes a space as thousands separator.
 
-Example: `328,5` or `328.5` or rounded off to `329`
+Example: `1328,5` or `1328.5` or rounded off to `1329`
 
-The OpenAPC dataset does not explicitly track special reasons which might influence prices, like prepayment discounts, central billing agreements or individual waivers. However, institutions are encouraged to give details on such circumstances in a README file which can be added to their individual data folders (see below).
+The OpenAPC dataset does not explicitly track special reasons which might influence prices, like prepayment discounts, central billing agreements or individual waivers. However, institutions can give details on such circumstances in a README.md file which can be added to their individual data folders.
 
 #### doi  
 Digital Object Identifier, _without_ the http part. Use [shortDOI Service](http://shortdoi.org/) for validation.
@@ -82,14 +82,14 @@ Enter uppercase TRUE if the article was published in a subscription based journa
 
 Example: `TRUE` or `FALSE`
 
-### Optional fields
+### _Optional_ fields
 
 If the article does **not have a DOI assigned**, these 4 fields have to be given as well:
 
 #### publisher  
 If you don't have entered a working DOI that we can use for lookup against CrossRef we would like you to enter the publisher name in this field. For analysis purposes, we would like to have the publisher name at a Bibsam consortia "contract level", which means that large publishers like Elsevier and Springer should have thir sub-publishers separated. For Springer, we would like you to enter Springer, Springer Open, BioMed Central, and Nature Publishing Group separately. For Elsevier, Cell Press goes separated from Elsevier.
 
-You may view a [[list of normalised publisher names here|publisher_names]].
+You may view a [list of normalised publisher names here](publisher_names.md).
 
 Example: `Elsevier` or `Taylor & Francis`
 
@@ -124,7 +124,7 @@ Example: `http://www.sciencedirect.com/science/article/pii/S1877050915008108`
 There are two ways to provide Open APC Sweden with your data:
 
 1. By sending a mail to `ulf.kronman [at] kb.se` with the Excel or CSV/TSV file attached.
-2. By initiating a _pull request_ on GitHub if you have an account and knows how to work with GitHub This process is described in a separate (upcoming) document in the project wiki.
+2. By initiating a _pull request_ on GitHub if you have an account and knows how to work with GitHub This process will be described in a separate (upcoming) document in the project wiki.
 
 
 

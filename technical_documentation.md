@@ -1,11 +1,11 @@
 # Technical documentation for Open APC Sweden
-Ulf Kronman, 2017-02-25
+Ulf Kronman, 2017-04-03
 
 ## Swedish pre-processing
 
-Run python script /python/se/clean\_and\_merge\_apc\_files.py -l se_SV.UTF-8
+Script: /python/se/clean\_and\_merge\_apc\_files.py -l se_SV.UTF-8
 
-Reads list of files to process from ../data/apc\_file\_list.txt
+Uses: Reads list of files to process from ../data/apc\_file\_list.txt
 
 Function: 
 
@@ -13,23 +13,30 @@ Function:
 * Changes SANT/FALSKT to TRUE/FALSE
 * Changes comma (,) decimal delimiter to period (.) decimal delimiter
 * Removes big number whitespace formatting from Excel
+* Checks for duplicate DOIs
 
-Result in /data/apc\_se\_merged.tsv
+Result: as TAB delimited in /data/apc\_se\_merged.tsv
 
 ## Main enrichment process
 
-Run python script /python/se/apc_csv_processing.py -l se_SV.UTF-8 ../data/apc_se_merged.tsv
+Script: /python/se/apc\_csv\_processing.py -l se\_SV.UTF-8 ../data/apc_se_merged.tsv
 
-Uses:
+Uses: /data/apc_se_merged.tsv
 
 Result: /python/out.csv
 
 ## Swedish post-processing
 
-Run python script /python/se/normalise_and_copy.py
+Script: /python/se/normalise\_and\_copy.py
 
 Uses: /python/out.csv
 
 Result: /data/apc_se.csv
 
 ## Analysis
+
+Script: statistics.Rmd
+
+Uses: /data/apc_se.csv
+
+Result: statistics.md
