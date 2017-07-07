@@ -1,8 +1,6 @@
 # Guide for contributing data to Open APC Sweden
 
-[updated 2017-04-21]
-
-You may contribute to the data gathering in the Open APC Sweden repository by downloading a template and filling in the fields in the template with data about the publication fees paid by your organisation. The filled template file is then uploaded to the Open APC Sweden GitHub site and your data is merged with other orgnisations' data and enriched with metadata from online services like CrossRef and DOAJ.
+You may contribute to the data gathering in the Open APC Sweden repository by downloading a template and filling in the fields in the template with data about the publication fees paid by your organisation. The file with data is then uploaded to the Open APC Sweden GitHub site and your data is merged with other orgnisations' data and enriched with metadata from online services like CrossRef and DOAJ.
 
 Finally, the data is run through an analysis script and the summary result is presented at our [statistics page](https://github.com/Kungbib/openapc-se/blob/master/statistics.md).
 
@@ -40,6 +38,7 @@ Example:
 | mah | 2015 | 2200 | 10.1177/1468 | TRUE | Sage | Ethnicities | 1468-7968 | | 1741-2706 | http://etn.sagepub.com/815588620 |
 
 ### Mandatory fields
+The tempate file contains 11 fields, but only 5 fields are mandatory, if you have the article DOI, since the rest of the data can be fetched from Crossref using the DOI for lookup.
 
 These mandatory fields must be present in every contribution:
 
@@ -61,17 +60,18 @@ Recommended conversion between SEK and EUR:
 * 2014: 0,11 EUR per SEK (multiply your SEK value with 0,11 to get EUR amount)
 * 2015: 0,11 EUR per SEK
 * 2016: 0,11 EUR per SEK
+* 2017: 0,10 EUR per SEK
 
 If you have to convert between another foreign currency like US$ or Brittish £ to Euro, you may either convert the currencies directly between each other or go via Swedish SEK as a middle currency, if you prefer.
 
-You may enter decimal data using a Swedish comma (,) as decimal delimiter or an English period (.) as decimal delimiter, but please be consistent about this throughout the file. If you are entering data in MS Excel, please don't format the cells for euro in Excel currency format, since this includes a space as thousands separator.
+You may enter decimal data using a Swedish comma (,) as decimal delimiter or an English period (.) as decimal delimiter, but please be consistent about this throughout the file. If you are entering data in MS Excel, please don't format the cells for euro in Excel currency format, since this includes a space as thousands separator, which causes problems during the automatic processing in later steps.
 
 Example: `1328,5` or `1328.5` or rounded off to `1329`
 
-The OpenAPC dataset does not explicitly track special reasons which might influence prices, like prepayment discounts, central billing agreements or individual waivers. However, institutions can give details on such circumstances in a README.md file which can be added to their individual data folders.
+The Open APC dataset does not explicitly track special reasons which might influence prices, like prepayment discounts, central billing agreements or individual waivers. However, institutions can give details on such circumstances in a README.md file which can be added to their individual data folders.
 
 #### doi  
-Digital Object Identifier, _without_ the http part. Use [shortDOI Service](http://shortdoi.org/) for validation.
+Digital Object Identifier, _without_ the http part. Please use the [shortDOI Service](http://shortdoi.org/) for validation.
 
 Example: `10.1109/IPDPS.2006.1639502`
 
@@ -126,8 +126,7 @@ There are two ways to provide Open APC Sweden with your data:
 1. By sending a mail to `ulf.kronman [at] kb.se` with the Excel or CSV/TSV file attached.
 2. By initiating a _pull request_ on GitHub if you have an account and knows how to work with GitHub This process will be described in a separate (upcoming) document in the project wiki.
 
-
-
+[Page updated 2017-07-07]
 
 
   
