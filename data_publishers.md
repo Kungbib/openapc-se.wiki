@@ -1,1 +1,1 @@
-The BIBSAM consortium aims to collect data relating to Swedish organisations from publishers. Data from a specific publisher can be found in the Data folder, Publisher's name, original data.
+The BIBSAM consortium aims to collect data relating to Swedish organisations from publishers. Data from a specific publisher can be found in the [data folder](https://github.com/Kungbib/openapc-se/tree/master/data), Publisher's name, original data.
