@@ -8,7 +8,7 @@
 
 * [[Instructions for data entry|Instructions-for-data-entry]] 
 * [[Publisher names|publisher_names]] 
-* [[Publisher data|publisher_names]]
+* [[Publisher data|data_publishers]]
 
 <!--- [[Updated instructions for data entry|guide-for-data-entry]] --->
 
