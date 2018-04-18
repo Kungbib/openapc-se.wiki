@@ -1,1 +1,3 @@
-The BIBSAM consortium aims to collect data relating to Swedish organisations from publishers. Data from a specific publisher can be found in the [data folder](https://github.com/Kungbib/openapc-se/tree/master/data), Publisher's name, original data.
+Starting in 2018, the National Library of Sweden has a new assignment from the government: to collect and present the total cost of scholarly publishing for universities. The total costs include licensing, publishing and administrative fees.
+
+As a consequence of this, the BIBSAM consortium aims to collect data regarding publishing fees directly from publishers. Data from a specific publisher can be found in the [data folder](https://github.com/Kungbib/openapc-se/tree/master/data) > Publisher's name > original data.
