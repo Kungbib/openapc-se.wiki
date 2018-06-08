@@ -123,7 +123,7 @@ Example: `http://www.sciencedirect.com/science/article/pii/S1877050915008108`
 
 There are two ways to provide Open APC Sweden with your data:
 
-1. By sending a mail to `ulf.kronman [at] kb.se` with the Excel or CSV/TSV file attached.
+1. By sending a mail to `camilla.lindelow [at] kb.se` with the Excel or CSV/TSV file attached.
 2. By initiating a _pull request_ on GitHub if you have an account and knows how to work with GitHub This process will be described in a separate (upcoming) document in the project wiki.
 
 [Page updated 2017-07-07]
