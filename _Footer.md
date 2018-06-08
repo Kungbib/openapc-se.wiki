@@ -6,6 +6,6 @@ It recognises efforts from [JISC](https://www.jisc-collections.ac.uk/Jisc-Monito
 
 **Contact**  
 For general comments, email Beate Eellend at the National Library of Sweden: **beate.eellend [at] kb.se**  
-For technical comments, contact Ulf Kronman at the National Library of Sweden: **ulf.kronman [at] kb.se**
+For technical comments, contact Ulf Kronman at the National Library of Sweden: **camilla.lindelow [at] kb.se**
 
 The content is licensed by [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
