@@ -61,6 +61,7 @@ Recommended conversion between SEK and EUR:
 * 2015: 0,11 EUR per SEK
 * 2016: 0,11 EUR per SEK
 * 2017: 0,10 EUR per SEK
+* 2018: 0,10 EUR per SEK
 
 If you have to convert between another foreign currency like US$ or Brittish £ to Euro, you may either convert the currencies directly between each other or go via Swedish SEK as a middle currency, if you prefer.
 
