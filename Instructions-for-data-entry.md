@@ -48,7 +48,7 @@ Institution code in [Swepub](http://bibliometri.swepub.kb.se/bibliometri) in low
 Example: `kth`
 
 #### period
-Financial year (only four digits) of the of APC payment.
+Financial year, the year the invoice is paid, of the of APC payment (only four digits).
 
 Example: `2016`
 
