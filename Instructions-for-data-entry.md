@@ -1,6 +1,8 @@
 # Guide for contributing data to Open APC Sweden
 
-You may contribute to the data gathering in the Open APC Sweden repository by downloading a template and filling in the fields in the template with data about the publication fees paid by your organisation. The file with data is then uploaded to the Open APC Sweden GitHub site and your data is merged with other orgnisations' data and enriched with metadata from online services like CrossRef and DOAJ.
+With some exceptions, we follow [the guidelines of the German Open APC](https://github.com/OpenAPC/openapc-de/wiki/Data-Submission-Handout)
+
+You may contribute to the data gathering in the Open APC Sweden repository by downloading a template and filling in the fields in the template with data about the publication fees paid by your organisation. The file with data is then uploaded to the Open APC Sweden GitHub site and your data is merged with other organisations' data and enriched with metadata from online services like CrossRef and DOAJ.
 
 Finally, the data is run through an analysis script and the summary result is presented at our [statistics page](https://github.com/Kungbib/openapc-se/blob/master/statistics.md).
 
