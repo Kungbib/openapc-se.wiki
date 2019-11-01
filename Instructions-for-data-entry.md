@@ -8,7 +8,7 @@ Finally, the data is run through an analysis script and the summary result is pr
 
 ## Data set
 
-The complete Open APC Sweden data set is composed of all the contributing institutions' delivered tabular datasets. Normalised journal titles and publisher names are imported from CrossRef via automated enrichment routines to make expenditures analysable. 
+The complete Open APC Sweden data set is composed of all the contributing institutions' delivered tabular datasets. Normalised journal titles and publisher names (with modifications) are imported from CrossRef via automated enrichment routines to make expenditures analysable. 
 
 The resulting summary data set is made available as an [enriched master CSV file](https://github.com/Kungbib/openapc-se/blob/master/data/apc_se.csv) on the project GitHub site.
 
@@ -50,12 +50,21 @@ Institution code in [Swepub](http://bibliometri.swepub.kb.se/bibliometri) in low
 Example: `kth`
 
 #### period
-Financial year, the year the invoice is paid, of the of APC payment (only four digits).
+Financial year, the year the invoice is paid, of the of APC payment (only four digits). The financial year may differ from the publication year.
 
 Example: `2016`
 
-#### euro (previously named "cost")
-Article processing charge. The actual invoice amount for the APC payment for the article in EUR, including all additional fees, but excluding VAT (if possible). If the invoice was paid in a different currency please convert it to EUR. In case an article has been published with a discount (or a coupon), enter the actual invoice amount. If the publication was published without a fee, please enter 0 in the euro column (this is to get a more correct calculation of the average cost of OA publication).
+#### euro
+Article processing charge.
+
+The amount reported in the euro field should be calculated according to the following policy:
+* All reported publication fees are gross values, modifiers like taxes or discounts should be included into the amount. The OpenAPC data set does not explicitly track special reasons which might influence prices. However, institutions are encouraged to report details on such circumstances in a README file which can be added to their individual data folders.
+* There's one exception to this principle: If article costs were split between multiple institutions, only one of them should report the full sum to OpenAPC.
+* Only the APC itself should be reported, no additional matters of expense like page/colour charges or submission fees.
+* Some journals do levy additional fees for corrections to published articles (corrigenda). Such expenditures are not part of the APC and thus should neither be added to the reported costs nor added to the data table as as separate entry (in case a DOI was assigned to the corrigendum).
+* Only articles which conform to a "standard" model of APC transactions should be reported (Direct payment of money for OA publication). If the cost was calculated in hindsight only (because the article was published under an offsetting contract or paid for with vouchers like in the RSC "Gold for gold" program), it should not be reported.
+
+If the invoice was paid in a different currency please convert it to EUR. If the publication was published without a fee, please enter 0 in the euro column (this is to get a more correct calculation of the average cost of OA publication).
 
 Recommended conversion between SEK and EUR:
 
@@ -127,7 +136,7 @@ Example: `http://www.sciencedirect.com/science/article/pii/S1877050915008108`
 There are two ways to provide Open APC Sweden with your data:
 
 1. By sending a mail to `camilla.lindelow [at] kb.se` with the Excel or CSV/TSV file attached.
-2. By initiating a _pull request_ on GitHub if you have an account and knows how to work with GitHub This process will be described in a separate (upcoming) document in the project wiki.
+2. By initiating a _pull request_ on GitHub if you have an account and knows how to work with GitHub.
 
 
   
