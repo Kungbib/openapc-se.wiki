@@ -2,7 +2,7 @@
 
 ### Meetings and workshops
 
-* [[Inaugural workshop and symposium 2016|meetings-workshops]]
+* [[Symposium 2016|meetings-workshops#open-apc-sweden-symposium-2016]]
 * [[Initial workshop 2016|meetings-workshops#initial-workshop-in-may-201]]
 
 ### Documentation
