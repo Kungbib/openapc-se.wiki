@@ -35,9 +35,9 @@ Every data field is represented by a table column and every article conforms to 
 Example:
 (scroll sideways to see full table)  
 
-| institution | period | euro | doi | is_hybrid | publisher | journal\_full\_title | issn | issn_print | issn_electronic| url |  
+| institution | period | sek | doi | is_hybrid | publisher | journal\_full\_title | issn | issn_print | issn_electronic| url |  
 | ---------- |----- |----- |----- |----- |----- |----- |----- |----- |----- |----- |  
-| mah | 2015 | 2200 | 10.1177/1468 | TRUE | Sage | Ethnicities | 1468-7968 | | 1741-2706 | http://etn.sagepub.com/815588620 |
+| mah | 2015 | 22800 | 10.1177/1468 | TRUE | Sage | Ethnicities | 1468-7968 | | 1741-2706 | http://etn.sagepub.com/815588620 |
 
 ### Mandatory fields
 The tempate file contains 11 fields, but only 5 fields are mandatory, if you have the article DOI, since the rest of the data can be fetched from Crossref using the DOI for lookup.
