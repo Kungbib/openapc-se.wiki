@@ -4,7 +4,7 @@ With some exceptions, we follow [the guidelines of the German Open APC](https://
 
 You may contribute to the data gathering in the Open APC Sweden repository by downloading a template and filling in the fields in the template with data about the publication fees paid by your organisation. The file with data is then uploaded to the Open APC Sweden GitHub site and your data is merged with other organisations' data and enriched with metadata from online services like CrossRef and DOAJ.
 
-Finally, the data is run through an analysis script and the summary result is presented at our [statistics page](https://github.com/Kungbib/openapc-se/blob/master/statistics.md).
+Finally, the data is run through an analysis script and the summary result is presented in our [statistics page](https://github.com/Kungbib/openapc-se/blob/master/statistics.md).
 
 ## Data set
 
@@ -50,21 +50,21 @@ Institution code in [Swepub](http://bibliometri.swepub.kb.se/bibliometri) in low
 Example: `kth`
 
 #### period
-Financial year, the year the invoice is paid, of the of APC payment (only four digits). The financial year may differ from the publication year.
+Financial year, the year the invoice is paid, of the of APC payment (only four digits). The financial year may differ from the publication year. One thing that occurs at the turn of a year is that invoice date/year and pay date/year may differ. Depending on various local systems the financial year may translate to invoice year or pay year. We suggest to be consistent in using one or the other.
 
 Example: `2016`
 
-#### euro
+#### sek
 Article processing charge.
 
-The amount reported in the euro field should be calculated according to the following policy:
-* All reported publication fees are gross values, modifiers like taxes or discounts should be included into the amount. The OpenAPC data set does not explicitly track special reasons which might influence prices. However, institutions are encouraged to report details on such circumstances in a README file which can be added to their individual data folders.
+The amount reported in the sek field should be calculated according to the following policy:
+* All reported publication fees are gross values, modifiers like taxes or discounts should be included into the amount. Most Swedish HEIs are VAT exempted, they report costs without the VAT. Those who do pay VAT include this in the reported sum. The OpenAPC data set does not explicitly track special reasons which might influence prices. However, institutions are encouraged to report details on such circumstances in a README file which can be added to their individual data folders.
 * There's one exception to this principle: If article costs were split between multiple institutions, only one of them should report the full sum to OpenAPC.
 * Only the APC itself should be reported, no additional matters of expense like page/colour charges or submission fees.
 * Some journals do levy additional fees for corrections to published articles (corrigenda). Such expenditures are not part of the APC and thus should neither be added to the reported costs nor added to the data table as as separate entry (in case a DOI was assigned to the corrigendum).
 * Only articles which conform to a "standard" model of APC transactions should be reported (Direct payment of money for OA publication). If the cost was calculated in hindsight only (because the article was published under an offsetting contract or paid for with vouchers like in the RSC "Gold for gold" program), it should not be reported.
 
-If the invoice was paid in a different currency please convert it to EUR. If the publication was published without a fee, please enter 0 in the euro column (this is to get a more correct calculation of the average cost of OA publication).
+If the publication was published without a fee, please enter 0 in the euro column (this is to get a more correct calculation of the average cost of OA publication).
 
 Recommended conversion between SEK and EUR:
 
@@ -73,8 +73,7 @@ Recommended conversion between SEK and EUR:
 * 2016: 0,11 EUR per SEK
 * 2017: 0,10 EUR per SEK
 * 2018: 0,10 EUR per SEK
-
-If you have to convert between another foreign currency like US$ or Brittish £ to Euro, you may either convert the currencies directly between each other or go via Swedish SEK as a middle currency, if you prefer.
+* As of 2019, the conversion is done at the National Library
 
 You may enter decimal data using a Swedish comma (,) as decimal delimiter or an English period (.) as decimal delimiter, but please be consistent about this throughout the file. If you are entering data in MS Excel, please don't format the cells for euro in Excel currency format, since this includes a space as thousands separator, which causes problems during the automatic processing in later steps.
 
@@ -99,7 +98,7 @@ Example: `TRUE` or `FALSE`
 If the article does **not have a DOI assigned**, these 4 fields have to be given as well:
 
 #### publisher  
-If you don't have entered a working DOI that we can use for lookup against CrossRef we would like you to enter the publisher name in this field. For analysis purposes, we would like to have the publisher name at a Bibsam consortia "contract level", which means that large publishers like Elsevier and Springer should have thir sub-publishers separated. For Springer, we would like you to enter Springer, Springer Open, BioMed Central, and Nature Publishing Group separately. For Elsevier, Cell Press goes separated from Elsevier.
+If you don't have entered a working DOI that we can use for lookup against CrossRef we would like you to enter the publisher name in this field. For analysis purposes, we would like to have the publisher name at a Bibsam consortia "contract level", which means that large publishers like Elsevier and Springer should have their sub-publishers separated. For Springer, we would like you to enter Springer, Springer Open, BioMed Central, and Nature Publishing Group separately. For Elsevier, Cell Press goes separated from Elsevier.
 
 You may view a [list of normalised publisher names here](publisher_names.md).
 
@@ -135,7 +134,7 @@ Example: `http://www.sciencedirect.com/science/article/pii/S1877050915008108`
 
 There are two ways to provide Open APC Sweden with your data:
 
-1. By sending a mail to `camilla.lindelow [at] kb.se` with the Excel or CSV/TSV file attached.
+1. By sending a mail to `openaccess [at] kb.se` with the Excel or CSV/TSV file attached.
 2. By initiating a _pull request_ on GitHub if you have an account and knows how to work with GitHub.
 
 
