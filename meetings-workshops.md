@@ -1,6 +1,7 @@
 # Open APC meetings and workshops
 
 ## Open APC workshop 2019
+In the 2019 workshop, a survey was done with all the participating HEIs.
 
 ## Open APC workshop 2018
 As of 2018, the National Library of Sweden has a governmental assignment to collect cost data for Swedish HEI scholarly publishing. Given this assignment, the National library decided to continue with the APC data collection. A workshop was held in the autumn of 2018, and 19 Swedish HEIs gathered to share best practice and discuss how to proceed.
