@@ -40,7 +40,7 @@ Example:
 | mah | 2015 | 22800 | 10.1177/1468 | TRUE | Sage | Ethnicities | 1468-7968 | | 1741-2706 | http://etn.sagepub.com/815588620 |
 
 ### Mandatory fields
-The tempate file contains 11 fields, but only 5 fields are mandatory, if you have the article DOI, since the rest of the data can be fetched from Crossref using the DOI for lookup.
+The template file contains 11 fields, but only 5 fields are mandatory, if you have the article DOI, since the rest of the data can be fetched from Crossref using the DOI for lookup.
 
 These mandatory fields must be present in every contribution:
 
