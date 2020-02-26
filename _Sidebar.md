@@ -12,7 +12,6 @@
 * [[Instructions for data entry|Instructions-for-data-entry]] 
 * [[Publisher names|publisher_names]] 
 * [[Publisher data|data_publishers]]
-* [[Other data sources]]
 
 <!--- [[Updated instructions for data entry|guide-for-data-entry]] --->
 
