@@ -2,6 +2,7 @@
 
 ### Meetings and workshops
 
+* [[Workshop 2018|meetings-workshops#open-apc-workshop-2018]]
 * [[Symposium 2016|meetings-workshops#open-apc-sweden-symposium-2016]]
 * [[Initial workshop 2016|meetings-workshops#initial-workshop-in-may-201]]
 
