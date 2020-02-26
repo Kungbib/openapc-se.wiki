@@ -3,6 +3,7 @@
 ### Meetings and workshops
 
 * [[Inaugural workshop and symposium 2016|meetings-workshops]]
+* [[Initial workshop 2016|meetings-workshops#initial-workshop-in-may-201]]
 
 ### Documentation
 
