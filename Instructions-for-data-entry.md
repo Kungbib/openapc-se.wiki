@@ -73,6 +73,7 @@ Recommended conversion between SEK and EUR:
 * 2016: 0.11 EUR per SEK
 * 2017: 0.10 EUR per SEK
 * 2018: 0.10 EUR per SEK
+
 As of 2019, the conversion is done at the National Library
 * 2019: 0.0944 EUR per SEK
 * 2020: 0.0954 EUR per SEK
