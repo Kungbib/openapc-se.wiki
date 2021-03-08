@@ -68,12 +68,14 @@ If the publication was published without a fee, please enter 0 in the euro colum
 
 Recommended conversion between SEK and EUR:
 
-* 2014: 0,11 EUR per SEK (multiply your SEK value with 0,11 to get EUR amount)
-* 2015: 0,11 EUR per SEK
-* 2016: 0,11 EUR per SEK
-* 2017: 0,10 EUR per SEK
-* 2018: 0,10 EUR per SEK
-* As of 2019, the conversion is done at the National Library
+* 2014: 0.11 EUR per SEK (multiply your SEK value with 0.11 to get EUR amount)
+* 2015: 0.11 EUR per SEK
+* 2016: 0.11 EUR per SEK
+* 2017: 0.10 EUR per SEK
+* 2018: 0.10 EUR per SEK
+As of 2019, the conversion is done at the National Library
+* 2019: 0.0944 EUR per SEK
+* 2020: 0.0954 EUR per SEK
 
 You may enter decimal data using a Swedish comma (,) as decimal delimiter or an English period (.) as decimal delimiter, but please be consistent about this throughout the file. If you are entering data in MS Excel, please don't format the cells for euro in Excel currency format, since this includes a space as thousands separator, which causes problems during the automatic processing in later steps.
 
