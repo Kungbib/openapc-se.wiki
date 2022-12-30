@@ -1,8 +1,8 @@
 # Open APC Sweden - documentation
 
-Open APC Sweden is a project initiated by the National Library of Sweden together with Swedish higher education institutions (HEIs) in order to investigate the possibilities of establishing an open open access publication cost system. 
+Open APC Sweden is a project initiated by the National Library of Sweden together with Swedish higher education institutions (HEIs) in 2016. The main goal is to collect publishing costs (Article Processing Charges, APCs) researchers in the HEIs pay to publish their publications open access.
 
-In order to establish Open APC Sweden there is a great need for a concerted effort by stakeholders. The current project aims to keep the Swedish HEI sector informed about ways in which to monitor the total cost of publication, which includes the collection of APCs. 
+Since many publishers now offer subscription and publishing deals (or transformative agreements) these costs are monitored at the Bibsam consortium. Open APC Sweden collects costs for publishers that are not currently part of Bibsam agreements.
 
 ## The aim of the Open APC Sweden repository is to:
 
@@ -21,8 +21,6 @@ In order to establish Open APC Sweden there is a great need for a concerted effo
 * enable the organisation of fee-based open access publishing in an efficient and sustainable way
 
 * learn about the market for APCs and the development of both full open access journals and hybrid journals 
-
-* model different APC offsetting schemes which have been developed for negotiations with publishers
 
 
 
