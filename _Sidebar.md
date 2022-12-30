@@ -2,7 +2,7 @@
 
 ### [[Meetings and workshops|meetings-workshops]]
 
-### Documentation
+### Instructions
 
 * [[Instructions for data entry|Instructions-for-data-entry]] 
 * [[Publisher names|publisher_names]] 
