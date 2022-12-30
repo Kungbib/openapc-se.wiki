@@ -1,6 +1,7 @@
 # Open APC meetings and workshops
 
-## Since 2018, yearly workshops for Open APC Sweden been hold in connection with Bibsam Open. These workshops is an opportunity for the HEIs collecting data to discuss and exchange best practice.
+## Annual workshops
+Since 2018, yearly workshops for Open APC Sweden been hold in connection with Bibsam Open. These workshops is an opportunity for the HEIs collecting data to discuss and exchange best practice.
 
 If you are interested in participating, please contact openaccess[at]kb.se
 
