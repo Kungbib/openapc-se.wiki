@@ -12,7 +12,7 @@
 
 ### Statistics
 
-* [Summary Statistics](https://github.com/Kungbib/openapc-se/blob/master/statistics.md)
+* [Summary Statistics](https://treemaps.openapc.net/apcdata/openapc/#institution/country=SWE)
 
 ### Technical Details
 
