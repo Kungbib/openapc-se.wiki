@@ -4,21 +4,19 @@ With some exceptions, we follow [the guidelines of the German Open APC](https://
 
 You may contribute to the data gathering in the Open APC Sweden repository by downloading a template and filling in the fields in the template with data about the publication fees paid by your organisation. The file with data is then uploaded to the Open APC Sweden GitHub site and your data is merged with other organisations' data and enriched with metadata from online services like CrossRef and DOAJ.
 
-Finally, the data is run through an analysis script and the summary result is presented in our [statistics page](https://github.com/Kungbib/openapc-se/blob/master/statistics.md).
-
 ## Data set
 
-The complete Open APC Sweden data set is composed of all the contributing institutions' delivered tabular datasets. Normalised journal titles and publisher names (with modifications) are imported from CrossRef via automated enrichment routines to make expenditures analysable. 
+The complete [Open APC Sweden data set](https://github.com/Kungbib/openapc-se/blob/master/data/apc_swe.csv) is composed of all the contributing institutions' delivered tabular datasets. Normalised journal titles and publisher names are imported from CrossRef via automated enrichment routines to make expenditures analysable.
 
-The resulting summary data set is made available as an [enriched master CSV file](https://github.com/Kungbib/openapc-se/blob/master/data/apc_se.csv) on the project GitHub site.
+## Book data
+Please follow the [instructions provided by Open APC Initiative for book data](https://github.com/OpenAPC/openapc-de/wiki/schema#bpc-data-set) 
 
+## Article data
 
-## Templates
+In the [template directory](https://github.com/Kungbib/openapc-se/tree/master/template) of the project GitHub there are three types of templates for download and use for articles:
 
-In the [template directory](https://github.com/Kungbib/openapc-se/tree/master/template) of the project GitHub there are three types of templates for download and use:
-
-* template.csv - a comma-separated file. Each field is separated with a comma and each publication is to be a row of data
-* template.tsv - a TAB-separated file with a TAB character separating each field and each publication is to be a row of data
+* [template.csv](https://github.com/Kungbib/openapc-se/blob/master/template/template.csv) - a comma-separated file. Each field is separated with a comma and each publication is to be a row of data
+* [template.tsv](https://github.com/Kungbib/openapc-se/blob/master/template/template.tsv) - a TAB-separated file with a TAB character separating each field and each publication is to be a row of data
 * [template.xlsx](https://github.com/Kungbib/openapc-se/blob/master/template/template.xlsx) - an Excel file where data about each publication is to be entered a row of data
 
 The Excel file can easily be downloaded by clicking on its name and then pressing the "download" button on the page or the link above. The CSV and TSV files are a bit trickier, since they are being displayed in the GitHub interface and you have to click the "Raw" button and then save the resulting page to your hard disk.
@@ -64,8 +62,6 @@ The amount reported in the sek field should be calculated according to the follo
 * Some journals do levy additional fees for corrections to published articles (corrigenda). Such expenditures are not part of the APC and thus should neither be added to the reported costs nor added to the data table as as separate entry (in case a DOI was assigned to the corrigendum).
 * Only articles which conform to a "standard" model of APC transactions should be reported (Direct payment of money for OA publication). If the cost was calculated in hindsight only (because the article was published under an offsetting contract or paid for with vouchers like in the RSC "Gold for gold" program), it should not be reported.
 
-If the publication was published without a fee, please enter 0 in the euro column (this is to get a more correct calculation of the average cost of OA publication).
-
 Recommended conversion between SEK and EUR:
 
 * 2014: 0.11 EUR per SEK (multiply your SEK value with 0.11 to get EUR amount)
@@ -74,9 +70,11 @@ Recommended conversion between SEK and EUR:
 * 2017: 0.10 EUR per SEK
 * 2018: 0.10 EUR per SEK
 
-As of 2019, the conversion is done at the National Library
+As of 2019, the conversion is done at the National Library following yearly means from [Sweden's Central Bank](https://www.riksbank.se/sv/statistik/sok-rantor--valutakurser/arsgenomsnitt-valutakurser/)
 * 2019: 0.0944 EUR per SEK
 * 2020: 0.0954 EUR per SEK
+* 2021: 0.0986 EUR per SEK
+* 2022: 0.0941 EUR per SEK
 
 You may enter decimal data using a Swedish comma (,) as decimal delimiter or an English period (.) as decimal delimiter, but please be consistent about this throughout the file. If you are entering data in MS Excel, please don't format the cells for euro in Excel currency format, since this includes a space as thousands separator, which causes problems during the automatic processing in later steps.
 
