@@ -5,7 +5,6 @@
 ### Instructions
 
 * [[Instructions for data entry|Instructions-for-data-entry]]  
-* [[Publisher data|data_publishers]]
 
 <!--- [[Updated instructions for data entry|guide-for-data-entry]] --->
 
