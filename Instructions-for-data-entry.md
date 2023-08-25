@@ -43,7 +43,7 @@ The template file contains 11 fields, but only 5 fields are mandatory, if you ha
 These mandatory fields must be present in every contribution:
 
 #### institution  
-Institution code in [Swepub](http://bibliometri.swepub.kb.se/bibliometri) in lower case for the organisation which covered the APC. You may view an updated [list of contributors here](https://github.com/Kungbib/openapc-se/blob/master/data/org_acronym_name_map.tsv).
+Institution code in [Swepub](http://bibliometri.swepub.kb.se/bibliometri) in lower case for the organisation which covered the APC. You may view an updated [list of contributors here](https://github.com/Kungbib/openapc-se/blob/master/data/delivering_orgs.csv).
 
 Example: `kth`
 
