@@ -11,13 +11,23 @@ The complete [Open APC Sweden data set](https://github.com/Kungbib/openapc-se/bl
 ## Book data
 Please follow the [instructions provided by Open APC Initiative for book data](https://github.com/OpenAPC/openapc-de/wiki/schema#bpc-data-set) 
 
+Note! Report cost in SEK. If more than one ISBN, add additional columns as indicated below.
+
+### Template fields book data
+
+| institution | period | sek | doi | backlist_oa | publisher | book_title | isbn_1 | isbn_2 | isbn_3 |
+| ---------- |----- |----- |----- |----- |----- |----- |----- |----- |----- | 
+| mandatory | mandatory | mandatory | mandatory | mandatory | recommended | recommended | backup | no | no | 
+
+Template files are available in the [template directory](https://github.com/Kungbib/openapc-se/tree/master/template) for csv-, tsv- or Excel-file.
+
 ## Article data
 
 In the [template directory](https://github.com/Kungbib/openapc-se/tree/master/template) of the project GitHub there are three types of templates for download and use for articles:
 
-* [template.csv](https://github.com/Kungbib/openapc-se/blob/master/template/template.csv) - a comma-separated file. Each field is separated with a comma and each publication is to be a row of data
-* [template.tsv](https://github.com/Kungbib/openapc-se/blob/master/template/template.tsv) - a TAB-separated file with a TAB character separating each field and each publication is to be a row of data
-* [template.xlsx](https://github.com/Kungbib/openapc-se/blob/master/template/template.xlsx) - an Excel file where data about each publication is to be entered a row of data
+* [apc_template.csv](https://github.com/Kungbib/openapc-se/blob/master/template/apc_template.csv) - a comma-separated file. Each field is separated with a comma and each publication is to be a row of data
+* [apc_template.tsv](https://github.com/Kungbib/openapc-se/blob/master/template/apc_template.tsv) - a TAB-separated file with a TAB character separating each field and each publication is to be a row of data
+* [apc_template.xlsx](https://github.com/Kungbib/openapc-se/blob/master/template/apc_template.xlsx) - an Excel file where data about each publication is to be entered a row of data
 
 The Excel file can easily be downloaded by clicking on its name and then pressing the "download" button on the page or the link above. The CSV and TSV files are a bit trickier, since they are being displayed in the GitHub interface and you have to click the "Raw" button and then save the resulting page to your hard disk.
 
