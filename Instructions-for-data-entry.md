@@ -111,10 +111,6 @@ If the article does **not have a DOI assigned**, these 4 fields have to be given
 #### publisher  
 If you don't have entered a working DOI that we can use for lookup against CrossRef we would like you to enter the publisher name in this field. For analysis purposes, we would like to have the publisher name at a Bibsam consortia "contract level", which means that large publishers like Elsevier and Springer should have their sub-publishers separated. For Springer, we would like you to enter Springer, Springer Open, BioMed Central, and Nature Publishing Group separately. For Elsevier, Cell Press goes separated from Elsevier.
 
-You may view a [list of normalised publisher names here](publisher_names.md).
-
-Example: `Elsevier` or `Taylor & Francis`
-
 The data enhancement process will map different publisher names against normalised publisher names, which might result in your entry ending up with a slightly different publisher name in the analysis.
 
 #### journal\_full\_title  
