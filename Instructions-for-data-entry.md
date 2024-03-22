@@ -9,9 +9,10 @@ You may contribute to the data gathering in the Open APC Sweden repository by do
 The complete [Open APC Sweden data set](https://github.com/Kungbib/openapc-se/blob/master/data/apc_swe.csv) is composed of all the contributing institutions' delivered tabular datasets. Normalised journal titles and publisher names are imported from CrossRef via automated enrichment routines to make expenditures analysable.
 
 ## Book data
-Please follow the [instructions provided by Open APC Initiative for book data](https://github.com/OpenAPC/openapc-de/wiki/schema#bpc-data-set) 
+With the exception of reporting cost in SEK we follow the [instructions provided by Open APC Initiative for book data](https://github.com/OpenAPC/openapc-de/wiki/schema#bpc-data-set) 
 
-Note! Report cost in SEK. If more than one ISBN, add additional columns as indicated below.
+The template table below describes the necessary columns, which is also the structure of the template files available in the [template directory](https://github.com/Kungbib/openapc-se/tree/master/template) for csv-, tsv- or Excel-file.
+If more than one ISBN, add additional columns as indicated below.
 
 ### Template fields book data
 
@@ -19,7 +20,6 @@ Note! Report cost in SEK. If more than one ISBN, add additional columns as indic
 | ---------- |----- |----- |----- |----- |----- |----- |----- |----- |----- | 
 | mandatory | mandatory | mandatory | mandatory | mandatory | recommended | recommended | backup | no | no | 
 
-Template files are available in the [template directory](https://github.com/Kungbib/openapc-se/tree/master/template) for csv-, tsv- or Excel-file.
 
 ## Article data
 
