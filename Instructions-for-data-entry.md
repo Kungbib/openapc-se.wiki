@@ -36,7 +36,7 @@ You may load the TAB-sparated (TSV) or comma-separated (CSV) template into MS Ex
 When you are finished editing, save the Excel or data file as a .tsv (TAB-separated) file. TAB-separated files are preferred, due to Excel using semicolon as delimiter in comma-separated files.
 You may also upload the Excel file for us to convert or mail us the Excel or TSV file.
 
-## Template fields  
+### Template fields  
 
 Every data field is represented by a table column and every article conforms to a single table row. 
 
