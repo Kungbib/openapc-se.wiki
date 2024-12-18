@@ -37,6 +37,7 @@ When you are finished editing, save the Excel or data file as a .tsv (TAB-separa
 You may also upload the Excel file for us to convert or mail us the Excel or TSV file.
 
 *Starting for 2024 data it is possible to report additional costs for article publishing.*
+
 Until these pages are updated with details use the information found on the [OpenAPC Initiative pages](https://github.com/OpenAPC/openapc-de/wiki/schema#apc-additional-costs-data-set)
 
 ### Template fields  
