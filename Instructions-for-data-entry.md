@@ -143,10 +143,14 @@ Example: `http://www.sciencedirect.com/science/article/pii/S1877050915008108`
 
 Starting for 2024 data it is possible to separately report additional costs for article publishing. 
 
-The information on the [OpenAPC Initiative pages](https://github.com/OpenAPC/openapc-de/wiki/schema#apc-additional-costs-data-set) describes how the data should be reported. Please note that as for other data you report the costs should be stated in SEK.
+The information on the [OpenAPC Initiative pages](https://github.com/OpenAPC/openapc-de/wiki/schema#apc-additional-costs-data-set) describes how the data should be reported. Please note that all costs should be reported in SEK.
 
-There are csv and tsv templates in the [templates folder](https://github.com/Kungbib/openapc-se/tree/master/template).
-There are no separate template in Excel, but there is a separate sheet in the apc_template.xlsx-file for additional costs.
+The different types of additional costs are divided in: _colour charge_, _cover charge_, _page charge_, _permission_, _reprint_, _submission fee_ and _payment fee_. For other additional costs either add them up and enter under the heading _other_, or enter them in separate columns under appropriate headings.
+
+The doi is mandatory.
+
+There are csv- and tsv-templates in the [templates folder](https://github.com/Kungbib/openapc-se/tree/master/template).
+There is no separate template in Excel, but there is a separate sheet in the apc_template.xlsx-file for additional costs.
 
 ## Submission of data
 
