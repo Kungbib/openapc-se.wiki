@@ -36,7 +36,7 @@ You may load the TAB-sparated (TSV) or comma-separated (CSV) template into MS Ex
 When you are finished editing, save the Excel or data file as a .tsv (TAB-separated) file. TAB-separated files are preferred, due to Excel using semicolon as delimiter in comma-separated files.
 You may also upload the Excel file for us to convert or mail us the Excel or TSV file.
 
-*Starting for 2024 data it is possible to separately report additional costs for article publishing, se below for details.*
+*Starting for 2024 data it is possible to separately report additional costs for article publishing, se [below for details](https://github.com/Kungbib/openapc-se/wiki/Instructions-for-data-entry#article-additional-cost-data).*
 
 ### Template fields  
 
