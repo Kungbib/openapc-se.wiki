@@ -2,7 +2,7 @@
 
 With some exceptions, we follow [the guidelines of the German Open APC](https://github.com/OpenAPC/openapc-de/wiki/Data-Submission-Handout)
 
-You may contribute to the data gathering in the Open APC Sweden repository by downloading a template and filling in the fields in the template with data about the publication fees paid by your organisation. The file with data is then uploaded to the Open APC Sweden GitHub site and your data is merged with other organisations' data and enriched with metadata from online services like CrossRef and DOAJ.
+You may contribute to the data gathering in the Open APC Sweden repository by downloading a template and filling in the fields in the template with data about the publication fees paid by your organisation. The file with data is then uploaded to the Open APC Sweden GitHub site or sent to KB (see instructions below). KB then controls the format and checks for duplicates before sending files to Open APC Initiative, where the data is merged with other organisations' data after being enriched with metadata from online services like CrossRef and DOAJ.
 
 ## Data set
 
@@ -36,9 +36,7 @@ You may load the TAB-sparated (TSV) or comma-separated (CSV) template into MS Ex
 When you are finished editing, save the Excel or data file as a .tsv (TAB-separated) file. TAB-separated files are preferred, due to Excel using semicolon as delimiter in comma-separated files.
 You may also upload the Excel file for us to convert or mail us the Excel or TSV file.
 
-*Starting for 2024 data it is possible to report additional costs for article publishing.*
-
-Until these pages are updated with details use the information found on the [OpenAPC Initiative pages](https://github.com/OpenAPC/openapc-de/wiki/schema#apc-additional-costs-data-set)
+*Starting for 2024 data it is possible to separately report additional costs for article publishing, se below for details.*
 
 ### Template fields  
 
@@ -140,6 +138,15 @@ ISSN for an electronic journal, if known
 A URL linking to the article full text (fulltextlänk)
 
 Example: `http://www.sciencedirect.com/science/article/pii/S1877050915008108`
+
+## Article additional cost data
+
+Starting for 2024 data it is possible to separately report additional costs for article publishing. 
+
+The information on the [OpenAPC Initiative pages](https://github.com/OpenAPC/openapc-de/wiki/schema#apc-additional-costs-data-set) describes how the data should be reported. Please note that as for other data you report the costs should be stated in SEK.
+
+There are csv and tsv templates in the [templates folder](https://github.com/Kungbib/openapc-se/tree/master/template).
+There are no separate template in Excel, but there is a separate sheet in the apc_template.xlsx-file for additional costs.
 
 ## Submission of data
 
